@@ -1,0 +1,4 @@
+Layer,Retention_Lakhs,Limit_Lakhs,Projected_2026_GWP,Stochastic_Expected_Loss_Lakhs,Stochastic_Pure_Rate_Pct
+Option A (500L xs 50L),50,500,3500,407.4,11.64
+Option B (500L xs 100L),100,500,3500,170.19,4.86
+Option C (500L xs 200L),200,500,3500,68.13,1.95
